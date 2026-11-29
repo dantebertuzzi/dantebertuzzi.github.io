@@ -43,29 +43,35 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </div>
 </section>
 
-<section id="methods" markdown="1">
-{% include section-head.html num="3" title="Metode" lede="Cum lucrez, în patru reguli." %}
+<section id="sites" markdown="1">
+{% include section-head.html num="3" title="Site-uri" lede="Proiecte pe web, dincolo de pachete." %}
 
-1. ### <span class="mono">3.1</span>Rezolvă dezordinea o singură dată
+{% include mk-site.html %}
+</section>
+
+<section id="methods" markdown="1">
+{% include section-head.html num="4" title="Metode" lede="Cum lucrez, în patru reguli." %}
+
+1. ### <span class="mono">4.1</span>Rezolvă dezordinea o singură dată
 
    Fișiere DBC, Latin-1, structuri care se schimbă de la an la an — gestionate în interiorul pachetului, ca nimeni după tine să nu mai fie nevoit s-o facă.
 
-2. ### <span class="mono">3.2</span>Verifică ipoteza nulă înainte să te bazezi pe ea
+2. ### <span class="mono">4.2</span>Verifică ipoteza nulă înainte să te bazezi pe ea
 
    Mai multe ipoteze nule clasice din criminalistica electorală nu sunt valabile pentru numărul de voturi. Pachetul măsoară rata de eroare pe care o obține efectiv pe datele tale.
 
-3. ### <span class="mono">3.3</span>Fiecare număr vine din cod
+3. ### <span class="mono">4.3</span>Fiecare număr vine din cod
 
    Lucrările sunt generate, nu tastate: figurile, tabelele și numerele din text ies toate din aceeași rulare reproductibilă.
 
-4. ### <span class="mono">3.4</span>Puține dependențe, suprafață mică
+4. ### <span class="mono">4.4</span>Puține dependențe, suprafață mică
 
    Hărți termice în terminal fără bibliotecă grafică; clienți API fără HTTP.jl. Se încarcă repede și sunt ușor de întreținut.
 {: .methods}
 </section>
 
 <section id="contact" markdown="1">
-{% include section-head.html num="4" title="Corespondență" %}
+{% include section-head.html num="5" title="Corespondență" %}
 
 <div class="corr">
   <a class="gh big" href="{{ site.github }}">{% include icon-github.svg %}github.com/dantebertuzzi</a>

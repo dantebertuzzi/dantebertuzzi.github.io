@@ -43,29 +43,35 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </div>
 </section>
 
-<section id="methods" markdown="1">
-{% include section-head.html num="3" title="Módszerek" lede="Így dolgozom, négy szabályban." %}
+<section id="sites" markdown="1">
+{% include section-head.html num="3" title="Weboldalak" lede="Webes projektek a csomagokon túl." %}
 
-1. ### <span class="mono">3.1</span>A káoszt egyszer kell kezelni
+{% include mk-site.html %}
+</section>
+
+<section id="methods" markdown="1">
+{% include section-head.html num="4" title="Módszerek" lede="Így dolgozom, négy szabályban." %}
+
+1. ### <span class="mono">4.1</span>A káoszt egyszer kell kezelni
 
    DBC-fájlok, Latin-1, évről évre változó szerkezet — mindezt a csomag kezeli, hogy később senkinek se kelljen.
 
-2. ### <span class="mono">3.2</span>Előbb ellenőrizd a nullhipotézist, csak aztán bízz benne
+2. ### <span class="mono">4.2</span>Előbb ellenőrizd a nullhipotézist, csak aztán bízz benne
 
    Több klasszikus választási-forenzikai nullhipotézis nem teljesül a szavazatszámokra. A csomag megméri, mekkora hibaarányt ad valójában a te adataidon.
 
-3. ### <span class="mono">3.3</span>Minden szám kódból származik
+3. ### <span class="mono">4.3</span>Minden szám kódból származik
 
    A tanulmányokat generálom, nem begépelem: az ábrák, a táblázatok és a szövegben szereplő számok mind ugyanabból a reprodukálható futtatásból jönnek.
 
-4. ### <span class="mono">3.4</span>Kevés függőség, kis felület
+4. ### <span class="mono">4.4</span>Kevés függőség, kis felület
 
    Hőtérképek a terminálban ábrázolókönyvtár nélkül; API-kliensek HTTP.jl nélkül. Gyorsan betöltődnek, könnyű karbantartani őket.
 {: .methods}
 </section>
 
 <section id="contact" markdown="1">
-{% include section-head.html num="4" title="Kapcsolat" %}
+{% include section-head.html num="5" title="Kapcsolat" %}
 
 <div class="corr">
   <a class="gh big" href="{{ site.github }}">{% include icon-github.svg %}github.com/dantebertuzzi</a>

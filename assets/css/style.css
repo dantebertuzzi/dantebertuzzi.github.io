@@ -157,6 +157,20 @@ td,tbody th{padding:14px 10px 14px 0;vertical-align:top;text-align:left;font-wei
 /* contato e rodape */
 .corr{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .corr p{margin:0;color:var(--muted);max-width:520px}
+/* sites */
+.site{display:grid;grid-template-columns:auto 1fr;gap:20px 36px;align-items:center;padding:26px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.mk{display:block;color:var(--ink);text-decoration:none;transition:color .2s,transform .15s}
+.mk:hover{color:var(--accent);transform:translateY(-1px)}
+.mk:focus-visible,.site-url:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+.mk-logo{display:block;height:64px;width:auto;aspect-ratio:3736/1266;fill:currentColor}
+.site-url{font-weight:600;font-size:14px;text-decoration:none}
+.site-url:hover{color:var(--accent)}
+.site-body p{margin:6px 0 0;color:var(--muted);max-width:560px;font-size:14.5px}
+.mk-ascii{display:none}
+[data-theme="terminal"] .mk-logo{display:none}
+[data-theme="terminal"] .mk-ascii{display:block;width:460px;height:auto;aspect-ratio:3736/1266}
+[data-theme="terminal"] .mk:hover{transform:none}
+@media (max-width:640px){.site{grid-template-columns:1fr}.mk-logo{height:52px}[data-theme="terminal"] .mk-ascii{width:min(460px,calc(100vw - 32px))}}
 .gh.big{padding:12px 20px;font-size:13px}
 .gh.big svg{width:20px;height:20px}
 footer{margin-top:clamp(80px,14vh,140px);padding-block:22px 40px;border-top:1px solid var(--ink);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted)}

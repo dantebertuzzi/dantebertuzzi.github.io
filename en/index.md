@@ -43,29 +43,35 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </div>
 </section>
 
-<section id="methods" markdown="1">
-{% include section-head.html num="3" title="Methods" lede="How I work, in four rules." %}
+<section id="sites" markdown="1">
+{% include section-head.html num="3" title="Websites" lede="Projects on the web, beyond the packages." %}
 
-1. ### <span class="mono">3.1</span>Absorb the mess once
+{% include mk-site.html %}
+</section>
+
+<section id="methods" markdown="1">
+{% include section-head.html num="4" title="Methods" lede="How I work, in four rules." %}
+
+1. ### <span class="mono">4.1</span>Absorb the mess once
 
    DBC files, Latin-1, layouts that drift between years — handled inside the package, so nobody downstream has to.
 
-2. ### <span class="mono">3.2</span>Check the null before trusting it
+2. ### <span class="mono">4.2</span>Check the null before trusting it
 
    Several classical election-forensics nulls do not hold for vote counts. The package measures the error rate it actually delivers on your data.
 
-3. ### <span class="mono">3.3</span>Every number comes from code
+3. ### <span class="mono">4.3</span>Every number comes from code
 
    Papers are generated, not typed: figures, tables and the numbers in the prose all come out of the same reproducible run.
 
-4. ### <span class="mono">3.4</span>Few dependencies, small surface
+4. ### <span class="mono">4.4</span>Few dependencies, small surface
 
    Terminal heatmaps with no plotting library; API clients without HTTP.jl. Fast to load, easy to keep alive.
 {: .methods}
 </section>
 
 <section id="contact" markdown="1">
-{% include section-head.html num="4" title="Correspondence" %}
+{% include section-head.html num="5" title="Correspondence" %}
 
 <div class="corr">
   <a class="gh big" href="{{ site.github }}">{% include icon-github.svg %}github.com/dantebertuzzi</a>

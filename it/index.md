@@ -43,29 +43,35 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </div>
 </section>
 
-<section id="methods" markdown="1">
-{% include section-head.html num="3" title="Metodi" lede="Come lavoro, in quattro regole." %}
+<section id="sites" markdown="1">
+{% include section-head.html num="3" title="Siti" lede="Progetti sul web, oltre ai pacchetti." %}
 
-1. ### <span class="mono">3.1</span>Assorbire il caos una volta sola
+{% include mk-site.html %}
+</section>
+
+<section id="methods" markdown="1">
+{% include section-head.html num="4" title="Metodi" lede="Come lavoro, in quattro regole." %}
+
+1. ### <span class="mono">4.1</span>Assorbire il caos una volta sola
 
    File DBC, Latin-1, tracciati che cambiano da un anno all’altro — gestiti dentro il pacchetto, così nessuno a valle deve farlo.
 
-2. ### <span class="mono">3.2</span>Verificare l’ipotesi nulla prima di fidarsene
+2. ### <span class="mono">4.2</span>Verificare l’ipotesi nulla prima di fidarsene
 
    Diverse ipotesi nulle classiche della forensica elettorale non valgono per i conteggi dei voti. Il pacchetto misura il tasso di errore che ottiene davvero sui tuoi dati.
 
-3. ### <span class="mono">3.3</span>Ogni numero viene dal codice
+3. ### <span class="mono">4.3</span>Ogni numero viene dal codice
 
    Gli articoli sono generati, non digitati: figure, tabelle e numeri nel testo escono tutti dalla stessa esecuzione riproducibile.
 
-4. ### <span class="mono">3.4</span>Poche dipendenze, superficie ridotta
+4. ### <span class="mono">4.4</span>Poche dipendenze, superficie ridotta
 
    Heatmap nel terminale senza librerie grafiche; client API senza HTTP.jl. Veloci da caricare, facili da mantenere.
 {: .methods}
 </section>
 
 <section id="contact" markdown="1">
-{% include section-head.html num="4" title="Corrispondenza" %}
+{% include section-head.html num="5" title="Corrispondenza" %}
 
 <div class="corr">
   <a class="gh big" href="{{ site.github }}">{% include icon-github.svg %}github.com/dantebertuzzi</a>

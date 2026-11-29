@@ -43,29 +43,35 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </div>
 </section>
 
-<section id="methods" markdown="1">
-{% include section-head.html num="3" title="Métodos" lede="Como trabalho, em quatro regras." %}
+<section id="sites" markdown="1">
+{% include section-head.html num="3" title="Sites" lede="Projetos na web, além dos pacotes." %}
 
-1. ### <span class="mono">3.1</span>Absorver a bagunça uma vez só
+{% include mk-site.html %}
+</section>
+
+<section id="methods" markdown="1">
+{% include section-head.html num="4" title="Métodos" lede="Como trabalho, em quatro regras." %}
+
+1. ### <span class="mono">4.1</span>Absorver a bagunça uma vez só
 
    Arquivos DBC, Latin-1, layouts que mudam de um ano para outro — tudo resolvido dentro do pacote, para que ninguém depois precise resolver.
 
-2. ### <span class="mono">3.2</span>Testar a hipótese nula antes de confiar nela
+2. ### <span class="mono">4.2</span>Testar a hipótese nula antes de confiar nela
 
    Várias hipóteses nulas clássicas da forense eleitoral não valem para contagens de votos. O pacote mede a taxa de erro que de fato entrega nos seus dados.
 
-3. ### <span class="mono">3.3</span>Todo número vem do código
+3. ### <span class="mono">4.3</span>Todo número vem do código
 
    Artigos são gerados, não digitados: figuras, tabelas e os números do texto saem todos da mesma execução reprodutível.
 
-4. ### <span class="mono">3.4</span>Poucas dependências, superfície pequena
+4. ### <span class="mono">4.4</span>Poucas dependências, superfície pequena
 
    Mapas de calor no terminal sem biblioteca gráfica; clientes de API sem HTTP.jl. Rápidos de carregar, fáceis de manter.
 {: .methods}
 </section>
 
 <section id="contact" markdown="1">
-{% include section-head.html num="4" title="Correspondência" %}
+{% include section-head.html num="5" title="Correspondência" %}
 
 <div class="corr">
   <a class="gh big" href="{{ site.github }}">{% include icon-github.svg %}github.com/dantebertuzzi</a>

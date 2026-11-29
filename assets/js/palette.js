@@ -22,8 +22,9 @@ function collect(dialog) {
     items.push({ group: lang, label: a.title,
       hint: a.hasAttribute("aria-current") ? "●" : a.hreflang, run: () => { location.href = a.href; } }));
 
-  document.querySelectorAll("header a.gh, footer a").forEach((a) =>
-    items.push({ group: link, label: a.textContent.trim(), hint: "↗", run: () => { location.href = a.href; } }));
+  document.querySelectorAll("header a.gh, main a.site-url, footer a").forEach((a) =>
+    items.push({ group: link, label: a.textContent.replace("↗","").trim(), hint: "↗",
+      run: () => { location.href = a.href; } }));
 
   return items;
 }
