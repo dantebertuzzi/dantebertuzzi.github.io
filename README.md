@@ -84,6 +84,16 @@ printed by the `cite` / `cite apa` command. `404.html` is a terminal-style
 page, `noindex`, that shows the requested path and picks its language from
 the URL prefix or the browser (`assets/js/not-found.js`).
 
+## Checks
+
+`.github/workflows/check.yml` runs on every push (it does not block the deploy):
+`scripts/check_contrast.rb` checks every theme's text colours against the
+background and panels (≥ 4.5:1), html-proofer checks internal links (external
+ones weekly and on manual runs), and pa11y-ci (`.pa11yci.js`) runs axe and
+HTML_CodeSniffer, WCAG 2 AA, on the five languages, the dark themes and the 404.
+Locally: `ruby scripts/check_contrast.rb`, `bundle exec htmlproofer _site`, and
+with `_site` served on port 4000, `npx pa11y-ci --config .pa11yci.js`.
+
 ## SEO
 
 Every page has its own title, description, canonical URL, `hreflang` links to

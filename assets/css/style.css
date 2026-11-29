@@ -25,8 +25,8 @@
   --accent:#e8805a;--river:#79b8bd;--bar:#4a5257;--sp:#79b8bd;
 }
 [data-theme="caatinga"]{
-  --bg:#ecdcbc;--panel:#e4d0aa;--ink:#2b1d10;--muted:#76603f;--rule:#cdb487;--faint:#dfc9a0;
-  --accent:#9a3818;--river:#55662a;--bar:#c4a675;--sp:#55662a;
+  --bg:#ecdcbc;--panel:#e4d0aa;--ink:#2b1d10;--muted:#6c5637;--rule:#cdb487;--faint:#dfc9a0;
+  --accent:#9a3818;--river:#4d5c24;--bar:#c4a675;--sp:#4d5c24;
 }
 [data-theme="terminal"]{
   --bg:#17181f;--panel:#1e1f28;--ink:#e2768b;--muted:#b7818d;--rule:#4a2f3a;--faint:#241f29;
