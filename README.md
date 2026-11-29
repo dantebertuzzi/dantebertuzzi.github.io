@@ -49,11 +49,14 @@ scripts/                 update_packages.rb
 ## Terminal theme and command palette
 
 The `terminal` theme is a CRT screen in the rose of Kanon.jl: scanlines, a vignette, Press Start
-2P headings (loaded only in this theme) and the sertão banner redrawn as
-animated ASCII on a `<canvas>` (`assets/js/ascii.js`; heat shimmer, a flowing
-river, characters scrambling under the pointer). It holds still under
-`prefers-reduced-motion`; without JavaScript the banner falls back to an
-rose-tinted image.
+2P headings (loaded only in this theme) and, in place of the sertão banner, a
+taller office scene (`assets/img/terminal-office.webp`, fetched only when the
+theme is used) drawn as animated ASCII on a `<canvas>` (`assets/js/ascii.js`:
+histogram equalisation, Sobel contours as `| - / \`, a CRT scan band,
+characters scrambling under the pointer). The image and the focal point are set
+by `data-ascii-src` / `data-ascii-focus` on `.desert-wrap` in
+`_layouts/default.html`. It holds still under `prefers-reduced-motion`; without
+JavaScript the banner falls back to a rose-tinted sertão.
 
 The command palette opens with Ctrl/⌘ K, `>` or `/` and lists sections,
 themes, languages and links, all read from the page itself

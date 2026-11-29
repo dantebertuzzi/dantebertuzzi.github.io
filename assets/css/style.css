@@ -263,6 +263,8 @@ kbd{font:10.5px "JetBrains Mono",monospace;padding:1px 5px;border:1px solid var(
 [data-theme="terminal"] .gh,[data-theme="terminal"] .themes button[aria-pressed="true"],[data-theme="terminal"] .cmd li[aria-selected="true"]{text-shadow:none}
 [data-theme="terminal"] .langs a svg{filter:grayscale(1) sepia(1) saturate(4) hue-rotate(-50deg) brightness(.8)}
 [data-theme="terminal"] .desert{filter:grayscale(1) sepia(1) saturate(3) hue-rotate(-50deg) brightness(.75)}
+/* no terminal, o banner vira a cena de escritório em ASCII (assets/js/ascii.js), mais alta */
+[data-theme="terminal"] .desert{aspect-ratio:2/1;max-height:64vh;object-fit:cover}
 [data-theme="terminal"] .cmd{box-shadow:0 0 0 1px var(--ink),0 0 40px rgba(226,118,139,.15)}
 
 @media (max-width:820px){
