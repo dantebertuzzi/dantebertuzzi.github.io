@@ -1,0 +1,9 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<dialog class="cmd" id="cmd" aria-label="{{ t.cmd }}" data-sec="{{ t.cmd_sec }}" data-theme-label="{{ t.cmd_theme }}" data-lang="{{ t.cmd_lang }}" data-link="{{ t.cmd_link }}">
+  <div class="cmd-in"><span class="mono" aria-hidden="true">&gt;</span>
+    <input type="text" role="combobox" aria-expanded="true" aria-controls="cmd-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="{{ t.cmd_ph }}">
+  </div>
+  <ul id="cmd-list" role="listbox" aria-label="{{ t.cmd }}"></ul>
+  <p class="cmd-empty" hidden>{{ t.cmd_empty }}</p>
+  <p class="cmd-hint mono">{{ t.cmd_hint }}</p>
+</dialog>

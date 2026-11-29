@@ -12,6 +12,15 @@ pt:
   t_auto: auto
   t_paper: papel
   t_night: noite
+  t_terminal: "terminal"
+  cmd: "comandos"
+  cmd_ph: "Digite um comando ou busque…"
+  cmd_hint: "↑↓ navegar · ⏎ selecionar · esc sair"
+  cmd_sec: "Seções"
+  cmd_theme: "Tema"
+  cmd_lang: "Idioma"
+  cmd_link: "Links"
+  cmd_empty: "Nada encontrado."
   a_desert: 'Pôr do sol no sertão: chapadas, o rio São Francisco e mandacarus'
   fig_title: Chuva por ano hidrológico, Petrolina, de 1963/64 a 2020/21
   fig_desc: Barras para 47 anos com dados válidos. A chuva cai cerca de 60 mm por década. Os anos mais secos são 2011/12, 2012/13 e 2016/17, entre 135 e 151 mm.
@@ -60,6 +69,15 @@ en:
   t_auto: auto
   t_paper: paper
   t_night: night
+  t_terminal: "terminal"
+  cmd: "commands"
+  cmd_ph: "Type a command or search…"
+  cmd_hint: "↑↓ navigate · ⏎ select · esc close"
+  cmd_sec: "Sections"
+  cmd_theme: "Theme"
+  cmd_lang: "Language"
+  cmd_link: "Links"
+  cmd_empty: "Nothing found."
   a_desert: 'Sunset over the sertão: flat-topped hills, the São Francisco river and mandacaru cacti'
   fig_title: Rainfall per hydrological year, Petrolina, 1963/64 to 2020/21
   fig_desc: Bars for 47 years with valid data. Rainfall falls by about 60 mm per decade. The driest years are 2011/12, 2012/13 and 2016/17, between 135 and 151 mm.
@@ -108,6 +126,15 @@ it:
   t_auto: auto
   t_paper: carta
   t_night: notte
+  t_terminal: "terminale"
+  cmd: "comandi"
+  cmd_ph: "Scrivi un comando o cerca…"
+  cmd_hint: "↑↓ naviga · ⏎ seleziona · esc chiudi"
+  cmd_sec: "Sezioni"
+  cmd_theme: "Tema"
+  cmd_lang: "Lingua"
+  cmd_link: "Link"
+  cmd_empty: "Nessun risultato."
   a_desert: 'Tramonto sul sertão: altipiani dalla cima piatta, il fiume São Francisco e cactus mandacaru'
   fig_title: Precipitazioni per anno idrologico, Petrolina, dal 1963/64 al 2020/21
   fig_desc: Barre per 47 anni con dati validi. Le precipitazioni diminuiscono di circa 60 mm per decennio. Gli anni più secchi sono il 2011/12, il 2012/13 e il 2016/17, tra 135 e 151 mm.
@@ -156,6 +183,15 @@ hu:
   t_auto: auto
   t_paper: papír
   t_night: éjszaka
+  t_terminal: "terminál"
+  cmd: "parancsok"
+  cmd_ph: "Írj be egy parancsot, vagy keress…"
+  cmd_hint: "↑↓ navigálás · ⏎ kiválasztás · esc bezárás"
+  cmd_sec: "Szakaszok"
+  cmd_theme: "Téma"
+  cmd_lang: "Nyelv"
+  cmd_link: "Linkek"
+  cmd_empty: "Nincs találat."
   a_desert: 'Naplemente a sertão felett: lapos tetejű fennsíkok, a São Francisco folyó és mandacaru kaktuszok'
   fig_title: Csapadék hidrológiai évenként, Petrolina, 1963/64–2020/21
   fig_desc: Oszlopok 47, érvényes adattal rendelkező évre. A csapadék évtizedenként körülbelül 60 mm-rel csökken. A legszárazabb évek a 2011/12-es, a 2012/13-as és a 2016/17-es, 135 és 151 mm között.
@@ -204,6 +240,15 @@ ro:
   t_auto: auto
   t_paper: hârtie
   t_night: noapte
+  t_terminal: "terminal"
+  cmd: "comenzi"
+  cmd_ph: "Scrie o comandă sau caută…"
+  cmd_hint: "↑↓ navighează · ⏎ selectează · esc închide"
+  cmd_sec: "Secțiuni"
+  cmd_theme: "Temă"
+  cmd_lang: "Limbă"
+  cmd_link: "Linkuri"
+  cmd_empty: "Niciun rezultat."
   a_desert: 'Apus de soare peste sertão: platouri cu vârful plat, râul São Francisco și cactuși mandacaru'
   fig_title: Precipitații pe an hidrologic, Petrolina, 1963/64–2020/21
   fig_desc: Bare pentru 47 de ani cu date valide. Precipitațiile scad cu aproximativ 60 mm pe deceniu. Cei mai secetoși ani sunt 2011/12, 2012/13 și 2016/17, între 135 și 151 mm.

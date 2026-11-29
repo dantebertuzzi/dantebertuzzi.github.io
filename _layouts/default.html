@@ -8,7 +8,10 @@
 <div class="page">
 {% include header.html %}
 
-<img class="desert" src="{{ '/assets/img/sertao.svg' | relative_url }}" width="937" height="161" fetchpriority="high" alt="{{ t.a_desert }}">
+<div class="desert-wrap">
+  <img class="desert" src="{{ '/assets/img/sertao.svg' | relative_url }}" width="937" height="161" fetchpriority="high" alt="{{ t.a_desert }}">
+  <canvas class="ascii" aria-hidden="true"></canvas>
+</div>
 
 <main>
 {{ content }}
@@ -16,6 +19,7 @@
 
 {% include footer.html %}
 </div>
+{% include cmd.html %}
 <script type="module" src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>

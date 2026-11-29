@@ -35,14 +35,29 @@ _includes/               head (SEO), structured data, header, footer,
                          flags, icons
 _data/i18n.yml           interface strings per language
 _data/packages.yml       Table 1: version and weekly commits per package
-assets/css/style.css     all styles (four colour themes, self-hosted font)
-assets/fonts/            JetBrains Mono, woff2, SIL Open Font License
-assets/js/               ES modules: theme switcher, table sorting
+_includes/cmd.html       command palette dialog
+assets/css/style.css     all styles (five colour themes, self-hosted fonts)
+assets/fonts/            JetBrains Mono and Press Start 2P, woff2, SIL Open Font License
+assets/js/               ES modules: theme switcher, table sorting, command
+                         palette, ASCII banner
 assets/img/              favicon, sertão banner, social preview image
 sitemap.xml, robots.txt  generated, with hreflang alternates
 scripts/                 update_packages.rb
 .github/workflows/       deploy; weekly package data update
 ```
+
+## Terminal theme and command palette
+
+The `terminal` theme is a CRT screen in the rose of Kanon.jl: scanlines, a vignette, Press Start
+2P headings (loaded only in this theme) and the sertão banner redrawn as
+animated ASCII on a `<canvas>` (`assets/js/ascii.js`; heat shimmer, a flowing
+river, characters scrambling under the pointer). It holds still under
+`prefers-reduced-motion`; without JavaScript the banner falls back to an
+rose-tinted image.
+
+The command palette opens with Ctrl/⌘ K, `>` or `/` and lists sections,
+themes, languages and links, all read from the page itself
+(`assets/js/palette.js`). Its button stays hidden without JavaScript.
 
 ## SEO
 

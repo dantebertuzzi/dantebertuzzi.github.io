@@ -14,6 +14,7 @@
       <button type="button" data-set="{{ th }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="{{ t[key] | default: th }}"><span class="sw {{ th }}"></span><span class="lbl-t">{{ t[key] | default: th }}</span></button>
       {%- endfor %}
     </div>
+    <button type="button" class="cmd-btn" data-cmd-open hidden aria-haspopup="dialog" aria-label="{{ t.cmd }}" title="{{ t.cmd }}"><span aria-hidden="true">&gt;_</span><kbd>Ctrl K</kbd></button>
     <a class="gh" href="{{ site.github }}">{% include icon-github.svg %}GitHub</a>
   </div>
 </header>

@@ -14,8 +14,8 @@ repository: https://github.com/dantebertuzzi/dantebertuzzi.github.io
 # ordem das bandeiras); o conteúdo de cada idioma é uma página (index.md, en/index.md...).
 default_lang: pt
 
-# Temas de cor (os rótulos vêm de _data/i18n.yml: t_auto, t_paper, t_night)
-themes: [auto, paper, night, caatinga]
+# Temas de cor (os rótulos vêm de _data/i18n.yml: t_auto, t_paper, t_night, t_terminal)
+themes: [auto, paper, night, caatinga, terminal]
 
 defaults:
   - scope: { path: "" }
