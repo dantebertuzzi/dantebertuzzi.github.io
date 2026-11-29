@@ -65,6 +65,16 @@ Command names stay in English; their descriptions are under `term` in
 `_data/i18n.yml`. In the terminal theme the MorrisonKühlsen logo is also
 redrawn as ASCII (`assets/js/ascii-logo.js`).
 
+## Interactive figure
+
+`assets/js/rain-chart.js` makes Figure 1 interactive without changing the SVG:
+it reads each year from the bars' `<title>` ("2012/13: 151 mm"), then shows a
+guide line and a card with the rainfall, the difference from the 1963/64–2008/09
+mean (536 mm, `data-mean` in `_includes/figure-rainfall.html`) and the rank
+among the driest years. ← → Home End step through the years when the chart has
+focus, and a button highlights the three driest. Without JavaScript the static
+figure keeps its native tooltips.
+
 ## Citation and 404
 
 The preprint data lives in `_data/preprint.yml`; `_includes/cite-copy.html`

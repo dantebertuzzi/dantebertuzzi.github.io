@@ -48,6 +48,10 @@ pt:
   fig_desc: Barras para 47 anos com dados válidos. A chuva cai cerca de 60 mm por década. Os anos mais secos são 2011/12, 2012/13 e 2016/17, entre 135 e 151 mm.
   fig_norm: média 1963/64–2008/09 · 536 mm
   fig_trend: tendência -60 mm / década
+  fig_vs: "em relação à média"
+  fig_rank: "mais seco: {n}º de {N}"
+  fig_hint: "Passe o mouse ou toque nas barras; em foco, ← → percorrem os anos."
+  fig_dry: "Destacar os 3 anos mais secos"
   nodata: dias válidos insuficientes
   fig_l: "<b>Figura 1</b>"
   fig_c: 'Chuva por ano hidrológico na estação 82983 do INMET, Petrolina, 1963/64–2020/21 (47 anos com dados válidos; círculos vazados marcam os anos com dados insuficientes). Tracejado: a média dos 35 anos válidos de 1963/64 a 2008/09. Contínuo: uma tendência de Sen–Theil ajustada aqui à mesma série, −60 mm por década; o artigo relata −60 [−87; −33]. <span class="pull">Um ano seco é ruído. Seis décadas deles são tendência.</span>'
@@ -127,6 +131,10 @@ en:
   fig_desc: Bars for 47 years with valid data. Rainfall falls by about 60 mm per decade. The driest years are 2011/12, 2012/13 and 2016/17, between 135 and 151 mm.
   fig_norm: mean 1963/64–2008/09 · 536 mm
   fig_trend: trend -60 mm / decade
+  fig_vs: "vs. the mean"
+  fig_rank: "driest: #{n} of {N}"
+  fig_hint: "Hover or tap the bars; when focused, ← → step through the years."
+  fig_dry: "Highlight the 3 driest years"
   nodata: not enough valid days
   fig_l: "<b>Figure 1</b>"
   fig_c: 'Rainfall per hydrological year at INMET station 82983, Petrolina, 1963/64–2020/21 (47 years with valid data; hollow dots mark years with insufficient data). Dashed: the mean of the 35 valid years from 1963/64 to 2008/09. Solid: a Sen–Theil trend fitted here to the same series, −60 mm per decade; the paper reports −60 [−87; −33]. <span class="pull">One dry year is noise. Six decades of them are a trend.</span>'
@@ -206,6 +214,10 @@ it:
   fig_desc: Barre per 47 anni con dati validi. Le precipitazioni diminuiscono di circa 60 mm per decennio. Gli anni più secchi sono il 2011/12, il 2012/13 e il 2016/17, tra 135 e 151 mm.
   fig_norm: media 1963/64–2008/09 · 536 mm
   fig_trend: tendenza -60 mm / decennio
+  fig_vs: "rispetto alla media"
+  fig_rank: "più secco: {n}° di {N}"
+  fig_hint: "Passa il mouse o tocca le barre; con il focus, ← → scorrono gli anni."
+  fig_dry: "Evidenzia i 3 anni più secchi"
   nodata: giorni validi insufficienti
   fig_l: "<b>Figura 1</b>"
   fig_c: 'Precipitazioni per anno idrologico alla stazione INMET 82983, Petrolina, 1963/64–2020/21 (47 anni con dati validi; i cerchi vuoti indicano gli anni con dati insufficienti). Tratteggio: la media dei 35 anni validi dal 1963/64 al 2008/09. Linea continua: una tendenza di Sen–Theil stimata qui sulla stessa serie, −60 mm per decennio; l’articolo riporta −60 [−87; −33]. <span class="pull">Un anno secco è rumore. Sei decenni di anni secchi sono una tendenza.</span>'
@@ -285,6 +297,10 @@ hu:
   fig_desc: Oszlopok 47, érvényes adattal rendelkező évre. A csapadék évtizedenként körülbelül 60 mm-rel csökken. A legszárazabb évek a 2011/12-es, a 2012/13-as és a 2016/17-es, 135 és 151 mm között.
   fig_norm: átlag 1963/64–2008/09 · 536 mm
   fig_trend: trend -60 mm / évtized
+  fig_vs: "az átlaghoz képest"
+  fig_rank: "legszárazabb: {n}. a {N}-ből"
+  fig_hint: "Vidd az egeret vagy koppints az oszlopokra; fókuszban a ← → lépked az évek között."
+  fig_dry: "A 3 legszárazabb év kiemelése"
   nodata: kevés az érvényes nap
   fig_l: "<b>1. ábra</b>"
   fig_c: 'Csapadék hidrológiai évenként az INMET 82983-as állomásán, Petrolina, 1963/64–2020/21 (47 év érvényes adattal; az üres karikák az elégtelen adatú éveket jelölik). Szaggatott vonal: az 1963/64 és 2008/09 közötti 35 érvényes év átlaga. Folytonos vonal: ugyanerre a sorra itt illesztett Sen–Theil-trend, évtizedenként −60 mm; a tanulmány −60 [−87; −33] értéket közöl. <span class="pull">Egy száraz év csak zaj. Hat évtizednyi száraz év már trend.</span>'
@@ -364,6 +380,10 @@ ro:
   fig_desc: Bare pentru 47 de ani cu date valide. Precipitațiile scad cu aproximativ 60 mm pe deceniu. Cei mai secetoși ani sunt 2011/12, 2012/13 și 2016/17, între 135 și 151 mm.
   fig_norm: media 1963/64–2008/09 · 536 mm
   fig_trend: tendință -60 mm / deceniu
+  fig_vs: "față de medie"
+  fig_rank: "cel mai secetos: locul {n} din {N}"
+  fig_hint: "Treci cu mouse-ul sau atinge barele; cu focus, ← → parcurg anii."
+  fig_dry: "Evidențiază cei mai secetoși 3 ani"
   nodata: zile valide insuficiente
   fig_l: "<b>Figura 1</b>"
   fig_c: 'Precipitații pe an hidrologic la stația INMET 82983, Petrolina, 1963/64–2020/21 (47 de ani cu date valide; cercurile goale marchează anii cu date insuficiente). Linie întreruptă: media celor 35 de ani valizi din 1963/64 până în 2008/09. Linie continuă: o tendință Sen–Theil ajustată aici pe aceeași serie, −60 mm pe deceniu; lucrarea raportează −60 [−87; −33]. <span class="pull">Un an secetos e zgomot. Șase decenii de ani secetoși sunt o tendință.</span>'

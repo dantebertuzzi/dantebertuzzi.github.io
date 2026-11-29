@@ -5,10 +5,12 @@ import { initPalette } from "./palette.js";
 import { initAscii } from "./ascii.js";
 import { initAsciiLogo } from "./ascii-logo.js";
 import { initCopy } from "./copy.js";
+import { initRainChart } from "./rain-chart.js";
 
 initTheme();
 initTableSort(document.getElementById("pkgs"));
 initPalette();
 initCopy();
+initRainChart();
 initAsciiLogo();
 initAscii();
