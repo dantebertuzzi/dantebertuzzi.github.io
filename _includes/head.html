@@ -3,9 +3,12 @@
 {%- assign og_image = '/assets/img/og.png' | absolute_url -%}
 <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ t.title }}</title>
+  <title>{% if page.nf %}404 · {{ t.nf_title }} — {{ site.title }}{% else %}{{ t.title }}{% endif %}</title>
   <meta name="description" content="{{ t.description }}">
   <meta name="author" content="{{ site.author.name }}">
+  {%- if page.nf %}
+  <meta name="robots" content="noindex">
+  {%- else %}
   <link rel="canonical" href="{{ canonical }}">
   {%- for l in site.data.i18n %}
   <link rel="alternate" hreflang="{{ l[1].html_lang }}" href="{{ l[1].url | absolute_url }}">
@@ -30,6 +33,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   {% include structured-data.html %}
+  {%- endif %}
 
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">

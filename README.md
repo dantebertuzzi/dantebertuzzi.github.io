@@ -65,6 +65,15 @@ Command names stay in English; their descriptions are under `term` in
 `_data/i18n.yml`. In the terminal theme the MorrisonKühlsen logo is also
 redrawn as ASCII (`assets/js/ascii-logo.js`).
 
+## Citation and 404
+
+The preprint data lives in `_data/preprint.yml`; `_includes/cite-copy.html`
+turns it into BibTeX and APA, copied by the buttons under the citation
+(`assets/js/copy.js`, hidden without JavaScript or the Clipboard API) and
+printed by the `cite` / `cite apa` command. `404.html` is a terminal-style
+page, `noindex`, that shows the requested path and picks its language from
+the URL prefix or the browser (`assets/js/not-found.js`).
+
 ## SEO
 
 Every page has its own title, description, canonical URL, `hreflang` links to

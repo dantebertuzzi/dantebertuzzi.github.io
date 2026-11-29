@@ -4,9 +4,11 @@ import { initTableSort } from "./table-sort.js";
 import { initPalette } from "./palette.js";
 import { initAscii } from "./ascii.js";
 import { initAsciiLogo } from "./ascii-logo.js";
+import { initCopy } from "./copy.js";
 
 initTheme();
 initTableSort(document.getElementById("pkgs"));
 initPalette();
+initCopy();
 initAsciiLogo();
 initAscii();

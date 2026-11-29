@@ -35,6 +35,8 @@ Kulcsszavak: statisztika · Julia · közadatok · reprodukálhatóság · féls
 Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina-PE (1961–2025): tendências do regime meteorológico e o que elas implicam para a frequência de anos muito secos.</span> Preprint, Zenodo, v1.3.2. [doi:10.5281/zenodo.24608594](https://doi.org/10.5281/zenodo.24608594){: .mono} · [kód és adatok](https://github.com/dantebertuzzi/meteo){: .mono}
 {: .cite}
 
+{% include cite-copy.html %}
+
 <div class="stats">
   <div class="stat"><div class="v">−60 <small>mm / évtized</small></div><p>Az éves csapadék trendje 2020/21-ig, 95%-os intervallum: −87 és −33 között.</p></div>
   <div class="stat"><div class="v">+0.40 <small>°C / évtized</small></div><p>Minimumhőmérséklet; a szomszédos állomásokhoz mért törések korrekciójával 0,19–0,31. A maximum évtizedenként +0,27 °C-kal nőtt (korrekcióval 0,19).</p></div>

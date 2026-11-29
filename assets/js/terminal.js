@@ -95,6 +95,11 @@ export function makeTerminal(term) {
       return [who, dek].filter(Boolean).join("\n");
     },
 
+    cite: (arg) => {
+      const id = /^apa/i.test(arg) ? "cite-apa" : "cite-bib";
+      return document.getElementById(id)?.content.textContent.trim() ?? `cite: ${term.nomatch}`;
+    },
+
     date: () => new Date().toLocaleString(document.documentElement.lang),
 
     echo: (arg) => arg,

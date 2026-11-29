@@ -35,6 +35,8 @@ Cuvinte-cheie: statistică · Julia · date publice · reproductibilitate · sem
 Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina-PE (1961–2025): tendências do regime meteorológico e o que elas implicam para a frequência de anos muito secos.</span> Preprint, Zenodo, v1.3.2. [doi:10.5281/zenodo.24608594](https://doi.org/10.5281/zenodo.24608594){: .mono} · [cod și date](https://github.com/dantebertuzzi/meteo){: .mono}
 {: .cite}
 
+{% include cite-copy.html %}
+
 <div class="stats">
   <div class="stat"><div class="v">−60 <small>mm / deceniu</small></div><p>Tendința precipitațiilor anuale până în 2020/21, interval de încredere 95% între −87 și −33.</p></div>
   <div class="stat"><div class="v">+0.40 <small>°C / deceniu</small></div><p>Temperatura minimă; între 0,19 și 0,31 după corectarea discontinuităților față de stațiile vecine. Maxima a crescut cu +0,27 °C pe deceniu (0,19 după corectare).</p></div>

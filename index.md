@@ -35,6 +35,8 @@ Palavras-chave: estatística · Julia · dados públicos · reprodutibilidade ·
 Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina-PE (1961–2025): tendências do regime meteorológico e o que elas implicam para a frequência de anos muito secos.</span> Preprint, Zenodo, v1.3.2. [doi:10.5281/zenodo.24608594](https://doi.org/10.5281/zenodo.24608594){: .mono} · [código e dados](https://github.com/dantebertuzzi/meteo){: .mono}
 {: .cite}
 
+{% include cite-copy.html %}
+
 <div class="stats">
   <div class="stat"><div class="v">−60 <small>mm / década</small></div><p>Tendência da chuva anual até 2020/21, intervalo de 95% de −87 a −33.</p></div>
   <div class="stat"><div class="v">+0.40 <small>°C / década</small></div><p>Temperatura mínima; de 0,19 a 0,31 corrigindo quebras frente às vizinhas. A máxima subiu +0,27 °C por década (0,19 com a correção).</p></div>

@@ -35,6 +35,8 @@ Keywords: statistics · Julia · public data · reproducibility · semi-arid
 Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina-PE (1961–2025): tendências do regime meteorológico e o que elas implicam para a frequência de anos muito secos.</span> Preprint, Zenodo, v1.3.2. [doi:10.5281/zenodo.24608594](https://doi.org/10.5281/zenodo.24608594){: .mono} · [code &amp; data](https://github.com/dantebertuzzi/meteo){: .mono}
 {: .cite}
 
+{% include cite-copy.html %}
+
 <div class="stats">
   <div class="stat"><div class="v">−60 <small>mm / decade</small></div><p>Annual rainfall trend up to 2020/21, 95% interval −87 to −33.</p></div>
   <div class="stat"><div class="v">+0.40 <small>°C / decade</small></div><p>Minimum temperature; 0.19 to 0.31 after correcting breaks against neighbouring stations. Maximum rose +0.27 °C per decade (0.19 after correction).</p></div>

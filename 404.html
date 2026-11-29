@@ -1,0 +1,25 @@
+---
+permalink: /404.html
+nf: true
+sitemap: false
+---
+{%- comment -%}
+O GitHub Pages serve esta página para qualquer endereço inexistente, em qualquer
+idioma. O texto sai em português; o script escolhe o idioma pelo prefixo do
+endereço (/en/, /it/...) ou pelo navegador e preenche o caminho pedido.
+{%- endcomment -%}
+<section class="nf" aria-labelledby="nf-h">
+  <div class="sec"><span class="mono num">§404</span><h2 id="nf-h" data-nf="nf_title">{{ site.data.i18n.pt.nf_title }}</h2></div>
+  <pre class="nf-term mono" aria-hidden="true">$ cd <span data-nf-path>~</span>
+bash: cd: <span data-nf-path>~</span>: No such file or directory
+$ <span class="nf-cursor">█</span></pre>
+  <p data-nf="nf_text">{{ site.data.i18n.pt.nf_text }}</p>
+  <p class="nf-links">
+    <a class="gh big" data-nf="nf_home" data-nf-href href="{{ '/' | relative_url }}">{{ site.data.i18n.pt.nf_home }}</a>
+    <span class="mono" data-nf="nf_try">{{ site.data.i18n.pt.nf_try }}</span>
+  </p>
+</section>
+<script type="application/json" id="nf-i18n">{
+{%- for l in site.data.i18n %}{{ l[0] | jsonify }}: {"url": {{ l[1].url | relative_url | jsonify }}, "nf_title": {{ l[1].nf_title | jsonify }}, "nf_text": {{ l[1].nf_text | jsonify }}, "nf_home": {{ l[1].nf_home | jsonify }}, "nf_try": {{ l[1].nf_try | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor %}}</script>
+<script src="{{ '/assets/js/not-found.js' | relative_url }}"></script>

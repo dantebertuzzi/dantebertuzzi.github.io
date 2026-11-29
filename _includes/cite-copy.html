@@ -1,0 +1,19 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign p = site.data.preprint -%}
+<div class="cite-tools" data-copy-tools hidden>
+  <span class="mono">{{ t.cite_copy }}</span>
+  <button type="button" class="mono" data-copy="cite-bib" data-ok="{{ t.cite_ok }}">BibTeX</button>
+  <button type="button" class="mono" data-copy="cite-apa" data-ok="{{ t.cite_ok }}">APA</button>
+</div>
+<template id="cite-bib">@misc{ {{- p.key }},
+  author    = { {{- p.author }}},
+  title     = { {{- p.title }}},
+  year      = { {{- p.year }}},
+  month     = {{ p.month }},
+  publisher = { {{- p.publisher }}},
+  version   = { {{- p.version }}},
+  doi       = { {{- p.doi }}},
+  url       = {https://doi.org/{{ p.doi }}},
+  note      = {Preprint}
+}</template>
+<template id="cite-apa">{{ p.author }} ({{ p.year }}). {{ p.title }} (Version {{ p.version }}) [Preprint]. {{ p.publisher }}. https://doi.org/{{ p.doi }}</template>
