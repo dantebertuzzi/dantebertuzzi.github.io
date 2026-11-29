@@ -14,7 +14,7 @@ Statistico. Scrivo pacchetti Julia che rendono riproducibili i dati pubblici bra
 <div class="abstract" markdown="1">
 <div class="mono">Sommario</div>
 
-I dati pubblici in Brasile sono ricchi e difficili da raggiungere: file DBC compressi, codifiche Latin-1, tracciati che cambiano da una versione all’altra. Il mio lavoro assorbe questo caos una volta sola, in pacchetti Julia open source, così l’analisi può partire dalla domanda invece che dal formato del file. Finora nove pacchetti coprono registri sanitari, elezioni, statistiche sulla criminalità, la biodiversità oceanica, la qualità dei dati, i modelli di documento e la gestione di progetti. Scrivo anche ricerca riproducibile: il mio ultimo preprint stima che un anno secco come il 2012/13, un tempo atteso circa ogni 38 anni a Petrolina, con la tendenza lineare alla fine della serie arrivi circa ogni 12–18.
+I dati pubblici in Brasile sono ricchi e difficili da raggiungere: file DBC compressi, codifiche Latin-1, tracciati che cambiano da una versione all’altra. Il mio lavoro assorbe questo caos una volta sola, in pacchetti Julia open source, così l’analisi può partire dalla domanda invece che dal formato del file. Finora otto pacchetti coprono registri sanitari, elezioni, statistiche sulla criminalità, la biodiversità oceanica, la qualità dei dati, i modelli di documento e la gestione di progetti. Scrivo anche ricerca riproducibile: il mio ultimo preprint stima che un anno secco come il 2012/13, un tempo atteso circa ogni 38 anni a Petrolina, con la tendenza lineare alla fine della serie arrivi circa ogni 12–18.
 
 Parole chiave: statistica · Julia · dati pubblici · riproducibilità · semiarido
 {: .kw .mono}
@@ -52,21 +52,17 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </section>
 
 <section id="methods" markdown="1">
-{% include section-head.html num="4" title="Metodi" lede="Come lavoro, in quattro regole." %}
+{% include section-head.html num="4" title="Metodi" lede="Come lavoro, in tre regole." %}
 
 1. ### <span class="mono">4.1</span>Assorbire il caos una volta sola
 
    File DBC, Latin-1, tracciati che cambiano da un anno all’altro — gestiti dentro il pacchetto, così nessuno a valle deve farlo.
 
-2. ### <span class="mono">4.2</span>Verificare l’ipotesi nulla prima di fidarsene
-
-   Diverse ipotesi nulle classiche della forensica elettorale non valgono per i conteggi dei voti. Il pacchetto misura il tasso di errore che ottiene davvero sui tuoi dati.
-
-3. ### <span class="mono">4.3</span>Ogni numero viene dal codice
+2. ### <span class="mono">4.2</span>Ogni numero viene dal codice
 
    Gli articoli sono generati, non digitati: figure, tabelle e numeri nel testo escono tutti dalla stessa esecuzione riproducibile.
 
-4. ### <span class="mono">4.4</span>Poche dipendenze, superficie ridotta
+3. ### <span class="mono">4.3</span>Poche dipendenze, superficie ridotta
 
    Heatmap nel terminale senza librerie grafiche; client API senza HTTP.jl. Veloci da caricare, facili da mantenere.
 {: .methods}

@@ -14,7 +14,7 @@ Statistician. Scriu pachete Julia care fac reproductibile datele publice din Bra
 <div class="abstract" markdown="1">
 <div class="mono">Rezumat</div>
 
-Datele publice din Brazilia sunt bogate și greu de accesat: fișiere DBC comprimate, codificări Latin-1, structuri care se schimbă de la o versiune la alta. Munca mea rezolvă această dezordine o singură dată, în pachete Julia open-source, astfel încât analiza să poată începe de la întrebare, nu de la formatul fișierului. Până acum, nouă pachete acoperă registre de sănătate, alegeri, statistici despre criminalitate, biodiversitatea oceanică, calitatea datelor, șabloane de documente și managementul proiectelor. Fac și cercetare reproductibilă: cel mai recent preprint al meu estimează că un an la fel de secetos ca 2012/13, care odinioară era de așteptat cam o dată la 38 de ani în Petrolina, sub tendința liniară vine acum, la sfârșitul seriei, cam o dată la 12–18 ani.
+Datele publice din Brazilia sunt bogate și greu de accesat: fișiere DBC comprimate, codificări Latin-1, structuri care se schimbă de la o versiune la alta. Munca mea rezolvă această dezordine o singură dată, în pachete Julia open-source, astfel încât analiza să poată începe de la întrebare, nu de la formatul fișierului. Până acum, opt pachete acoperă registre de sănătate, alegeri, statistici despre criminalitate, biodiversitatea oceanică, calitatea datelor, șabloane de documente și managementul proiectelor. Fac și cercetare reproductibilă: cel mai recent preprint al meu estimează că un an la fel de secetos ca 2012/13, care odinioară era de așteptat cam o dată la 38 de ani în Petrolina, sub tendința liniară vine acum, la sfârșitul seriei, cam o dată la 12–18 ani.
 
 Cuvinte-cheie: statistică · Julia · date publice · reproductibilitate · semiarid
 {: .kw .mono}
@@ -52,21 +52,17 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </section>
 
 <section id="methods" markdown="1">
-{% include section-head.html num="4" title="Metode" lede="Cum lucrez, în patru reguli." %}
+{% include section-head.html num="4" title="Metode" lede="Cum lucrez, în trei reguli." %}
 
 1. ### <span class="mono">4.1</span>Rezolvă dezordinea o singură dată
 
    Fișiere DBC, Latin-1, structuri care se schimbă de la an la an — gestionate în interiorul pachetului, ca nimeni după tine să nu mai fie nevoit s-o facă.
 
-2. ### <span class="mono">4.2</span>Verifică ipoteza nulă înainte să te bazezi pe ea
-
-   Mai multe ipoteze nule clasice din criminalistica electorală nu sunt valabile pentru numărul de voturi. Pachetul măsoară rata de eroare pe care o obține efectiv pe datele tale.
-
-3. ### <span class="mono">4.3</span>Fiecare număr vine din cod
+2. ### <span class="mono">4.2</span>Fiecare număr vine din cod
 
    Lucrările sunt generate, nu tastate: figurile, tabelele și numerele din text ies toate din aceeași rulare reproductibilă.
 
-4. ### <span class="mono">4.4</span>Puține dependențe, suprafață mică
+3. ### <span class="mono">4.3</span>Puține dependențe, suprafață mică
 
    Hărți termice în terminal fără bibliotecă grafică; clienți API fără HTTP.jl. Se încarcă repede și sunt ușor de întreținut.
 {: .methods}

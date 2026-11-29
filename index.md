@@ -14,7 +14,7 @@ Estatístico. Escrevo pacotes Julia que tornam reprodutíveis os dados públicos
 <div class="abstract" markdown="1">
 <div class="mono">Resumo</div>
 
-Os dados públicos no Brasil são ricos e difíceis de alcançar: arquivos DBC comprimidos, codificação Latin-1, layouts que mudam a cada nova versão. Meu trabalho absorve essa bagunça uma vez só, em pacotes Julia de código aberto, para que a análise comece pela pergunta e não pelo formato do arquivo. Até agora, nove pacotes cobrem registros de saúde, eleições, estatísticas criminais, biodiversidade marinha, qualidade de dados, modelos de documentos e gestão de projetos. Também faço pesquisa reprodutível: meu preprint mais recente estima que um ano tão seco quanto 2012/13, antes esperado a cada 38 anos em Petrolina, pela tendência linear, no fim da série volta a cada 12 a 18 anos, aproximadamente.
+Os dados públicos no Brasil são ricos e difíceis de alcançar: arquivos DBC comprimidos, codificação Latin-1, layouts que mudam a cada nova versão. Meu trabalho absorve essa bagunça uma vez só, em pacotes Julia de código aberto, para que a análise comece pela pergunta e não pelo formato do arquivo. Até agora, oito pacotes cobrem registros de saúde, eleições, estatísticas criminais, biodiversidade marinha, qualidade de dados, modelos de documentos e gestão de projetos. Também faço pesquisa reprodutível: meu preprint mais recente estima que um ano tão seco quanto 2012/13, antes esperado a cada 38 anos em Petrolina, pela tendência linear, no fim da série volta a cada 12 a 18 anos, aproximadamente.
 
 Palavras-chave: estatística · Julia · dados públicos · reprodutibilidade · semiárido
 {: .kw .mono}
@@ -52,21 +52,17 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </section>
 
 <section id="methods" markdown="1">
-{% include section-head.html num="4" title="Métodos" lede="Como trabalho, em quatro regras." %}
+{% include section-head.html num="4" title="Métodos" lede="Como trabalho, em três regras." %}
 
 1. ### <span class="mono">4.1</span>Absorver a bagunça uma vez só
 
    Arquivos DBC, Latin-1, layouts que mudam de um ano para outro — tudo resolvido dentro do pacote, para que ninguém depois precise resolver.
 
-2. ### <span class="mono">4.2</span>Testar a hipótese nula antes de confiar nela
-
-   Várias hipóteses nulas clássicas da forense eleitoral não valem para contagens de votos. O pacote mede a taxa de erro que de fato entrega nos seus dados.
-
-3. ### <span class="mono">4.3</span>Todo número vem do código
+2. ### <span class="mono">4.2</span>Todo número vem do código
 
    Artigos são gerados, não digitados: figuras, tabelas e os números do texto saem todos da mesma execução reprodutível.
 
-4. ### <span class="mono">4.4</span>Poucas dependências, superfície pequena
+3. ### <span class="mono">4.3</span>Poucas dependências, superfície pequena
 
    Mapas de calor no terminal sem biblioteca gráfica; clientes de API sem HTTP.jl. Rápidos de carregar, fáceis de manter.
 {: .methods}

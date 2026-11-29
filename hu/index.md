@@ -14,7 +14,7 @@ Statisztikus vagyok. Julia-csomagokat írok, amelyek reprodukálhatóvá teszik 
 <div class="abstract" markdown="1">
 <div class="mono">Összefoglaló</div>
 
-Brazília közadatai gazdagok, de nehezen hozzáférhetők: tömörített DBC-fájlok, Latin-1 kódolás, kiadásról kiadásra változó szerkezet. A munkám ezt a káoszt egyszer, nyílt forráskódú Julia-csomagokban kezeli, így az elemzés a kérdésnél kezdődhet, nem a fájlformátumnál. Eddig kilenc csomag fedi le az egészségügyi nyilvántartásokat, a választásokat, a bűnügyi statisztikákat, az óceáni biodiverzitást, az adatminőséget, a dokumentumsablonokat és a projektmenedzsmentet. Reprodukálható kutatást is végzek: legutóbbi preprintem szerint egy olyan száraz év, mint a 2012/13-as, amely Petrolinában korábban nagyjából 38 évente fordult elő, a lineáris trend szerint a sor végén körülbelül 12–18 évente jön el.
+Brazília közadatai gazdagok, de nehezen hozzáférhetők: tömörített DBC-fájlok, Latin-1 kódolás, kiadásról kiadásra változó szerkezet. A munkám ezt a káoszt egyszer, nyílt forráskódú Julia-csomagokban kezeli, így az elemzés a kérdésnél kezdődhet, nem a fájlformátumnál. Eddig nyolc csomag fedi le az egészségügyi nyilvántartásokat, a választásokat, a bűnügyi statisztikákat, az óceáni biodiverzitást, az adatminőséget, a dokumentumsablonokat és a projektmenedzsmentet. Reprodukálható kutatást is végzek: legutóbbi preprintem szerint egy olyan száraz év, mint a 2012/13-as, amely Petrolinában korábban nagyjából 38 évente fordult elő, a lineáris trend szerint a sor végén körülbelül 12–18 évente jön el.
 
 Kulcsszavak: statisztika · Julia · közadatok · reprodukálhatóság · félszáraz éghajlat
 {: .kw .mono}
@@ -52,21 +52,17 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </section>
 
 <section id="methods" markdown="1">
-{% include section-head.html num="4" title="Módszerek" lede="Így dolgozom, négy szabályban." %}
+{% include section-head.html num="4" title="Módszerek" lede="Így dolgozom, három szabályban." %}
 
 1. ### <span class="mono">4.1</span>A káoszt egyszer kell kezelni
 
    DBC-fájlok, Latin-1, évről évre változó szerkezet — mindezt a csomag kezeli, hogy később senkinek se kelljen.
 
-2. ### <span class="mono">4.2</span>Előbb ellenőrizd a nullhipotézist, csak aztán bízz benne
-
-   Több klasszikus választási-forenzikai nullhipotézis nem teljesül a szavazatszámokra. A csomag megméri, mekkora hibaarányt ad valójában a te adataidon.
-
-3. ### <span class="mono">4.3</span>Minden szám kódból származik
+2. ### <span class="mono">4.2</span>Minden szám kódból származik
 
    A tanulmányokat generálom, nem begépelem: az ábrák, a táblázatok és a szövegben szereplő számok mind ugyanabból a reprodukálható futtatásból jönnek.
 
-4. ### <span class="mono">4.4</span>Kevés függőség, kis felület
+3. ### <span class="mono">4.3</span>Kevés függőség, kis felület
 
    Hőtérképek a terminálban ábrázolókönyvtár nélkül; API-kliensek HTTP.jl nélkül. Gyorsan betöltődnek, könnyű karbantartani őket.
 {: .methods}

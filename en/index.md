@@ -14,7 +14,7 @@ Statistician. I write Julia packages that make Brazilian public data reproducibl
 <div class="abstract" markdown="1">
 <div class="mono">Abstract</div>
 
-Public data in Brazil is rich and hard to reach: compressed DBC files, Latin-1 encodings, layouts that change between releases. My work absorbs that mess once, in open-source Julia packages, so the analysis can start at the question instead of at the file format. Nine packages so far cover health records, elections, crime statistics, ocean biodiversity, data quality, document templating and project management. I also write reproducible research: my latest preprint estimates that a year as dry as 2012/13, once expected about every 38 years in Petrolina, under the linear trend now comes about every 12 to 18 at the end of the record.
+Public data in Brazil is rich and hard to reach: compressed DBC files, Latin-1 encodings, layouts that change between releases. My work absorbs that mess once, in open-source Julia packages, so the analysis can start at the question instead of at the file format. Eight packages so far cover health records, elections, crime statistics, ocean biodiversity, data quality, document templating and project management. I also write reproducible research: my latest preprint estimates that a year as dry as 2012/13, once expected about every 38 years in Petrolina, under the linear trend now comes about every 12 to 18 at the end of the record.
 
 Keywords: statistics · Julia · public data · reproducibility · semi-arid
 {: .kw .mono}
@@ -52,21 +52,17 @@ Bertuzzi, D. de S. (2026). <span class="t">Menos chuva e mais calor em Petrolina
 </section>
 
 <section id="methods" markdown="1">
-{% include section-head.html num="4" title="Methods" lede="How I work, in four rules." %}
+{% include section-head.html num="4" title="Methods" lede="How I work, in three rules." %}
 
 1. ### <span class="mono">4.1</span>Absorb the mess once
 
    DBC files, Latin-1, layouts that drift between years — handled inside the package, so nobody downstream has to.
 
-2. ### <span class="mono">4.2</span>Check the null before trusting it
-
-   Several classical election-forensics nulls do not hold for vote counts. The package measures the error rate it actually delivers on your data.
-
-3. ### <span class="mono">4.3</span>Every number comes from code
+2. ### <span class="mono">4.2</span>Every number comes from code
 
    Papers are generated, not typed: figures, tables and the numbers in the prose all come out of the same reproducible run.
 
-4. ### <span class="mono">4.4</span>Few dependencies, small surface
+3. ### <span class="mono">4.3</span>Few dependencies, small surface
 
    Terminal heatmaps with no plotting library; API clients without HTTP.jl. Fast to load, easy to keep alive.
 {: .methods}
