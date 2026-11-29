@@ -58,6 +58,12 @@ rose-tinted image.
 The command palette opens with Ctrl/⌘ K, `>` or `/` and lists sections,
 themes, languages and links, all read from the page itself
 (`assets/js/palette.js`). Its button stays hidden without JavaScript.
+It also works as a small shell (`assets/js/terminal.js`): `help`, `ls`,
+`ls packages`, `cat <section>`, `open <package|site>`, `theme <name>`,
+`lang <code>`, `whoami`, `date`, `echo`, `clear`; Ctrl+P/N walk the history.
+Command names stay in English; their descriptions are under `term` in
+`_data/i18n.yml`. In the terminal theme the MorrisonKühlsen logo is also
+redrawn as ASCII (`assets/js/ascii-logo.js`).
 
 ## SEO
 

@@ -29,6 +29,7 @@ export function initAscii() {
   source.src = img.currentSrc || img.src;
 
   const sample = () => {
+    if (!cols || !rows) return;   // banner oculto ou ainda sem layout
     const off = document.createElement("canvas");
     off.width = cols; off.height = rows;
     const o = off.getContext("2d", { willReadFrequently: true });
@@ -54,6 +55,7 @@ export function initAscii() {
 
   const resize = () => {
     const r = wrap.getBoundingClientRect();
+    if (!r.width || !r.height) { cols = rows = 0; lum = null; return; }
     dpr = Math.min(devicePixelRatio || 1, 2);
     canvas.width = Math.round(r.width * dpr);
     canvas.height = Math.round(r.height * dpr);

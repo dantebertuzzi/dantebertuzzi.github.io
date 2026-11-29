@@ -1,6 +1,8 @@
 // Paleta de comandos: Ctrl/Cmd+K, ">" ou "/" abre; ↑↓ navega, Enter executa, Esc fecha.
 // Os itens saem da própria página (seções, botões de tema, bandeiras, links),
 // então não há lista para manter em dia nem texto a traduzir aqui.
+import { makeTerminal } from "./terminal.js";
+
 const fold = (s) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 
 function collect(dialog) {
@@ -35,6 +37,25 @@ export function initPalette() {
   const input = dialog.querySelector("input");
   const list = dialog.querySelector("ul");
   const empty = dialog.querySelector(".cmd-empty");
+  const out = dialog.querySelector(".cmd-out");
+  let term = {};
+  try { term = JSON.parse(document.getElementById("cmd-term")?.textContent || "{}"); } catch {}
+  const sh = makeTerminal(term);
+  const history = [];
+  let back = -1;
+
+  // Executa uma linha no "shell" e escreve o resultado na área de saída.
+  const runLine = (line) => {
+    const cmd = sh.parse(line);
+    if (!cmd) return;
+    history.unshift(line.trim()); back = -1;
+    const r = sh.run(cmd);
+    if (r.clear) { out.textContent = ""; out.hidden = true; return; }
+    out.textContent += (out.textContent ? "\n\n" : "") + "$ " + line.trim() + (r.text ? "\n" + r.text : "");
+    out.hidden = false;
+    out.scrollTop = out.scrollHeight;
+    if (r.go) setTimeout(() => { location.href = r.go; }, 250);
+  };
   let items = [];
   let shown = [];
   let active = 0;
@@ -50,7 +71,12 @@ export function initPalette() {
 
   const render = () => {
     const q = fold(input.value.trim());
-    shown = items.filter((it) => !q || fold(`${it.group} ${it.label}`).includes(q));
+    const line = input.value.trim();
+    const cmd = sh.parse(line);
+    // Linha com comando conhecido: um único item que a executa.
+    if (cmd) shown = [{ group: term.group, label: line, hint: "⏎ " + (term.run ?? ""), keep: true, run: () => runLine(line) }];
+    else shown = items.concat(sh.names.map((c) => ({ group: term.group, label: c, hint: sh.describe(c), keep: true,
+      run: () => runLine(c) }))).filter((it) => !q || fold(`${it.group} ${it.label}`).includes(q));
     list.replaceChildren();
     let group = null;
     shown.forEach((it, k) => {
@@ -80,6 +106,7 @@ export function initPalette() {
   const exec = (k) => {
     const it = shown[k];
     if (!it) return;
+    if (it.keep) { it.run(); input.value = ""; render(); input.focus(); return; }
     dialog.close();
     it.run();
   };
@@ -98,6 +125,13 @@ export function initPalette() {
     if (e.key === "ArrowDown") { e.preventDefault(); setActive(active + 1); }
     else if (e.key === "ArrowUp") { e.preventDefault(); setActive(active - 1); }
     else if (e.key === "Enter") { e.preventDefault(); exec(active); }
+    // Histórico do shell: Ctrl+↑/↓ (as setas sozinhas navegam na lista).
+    else if (e.ctrlKey && (e.key === "p" || e.key === "n") && history.length) {
+      e.preventDefault();
+      back = Math.max(-1, Math.min(history.length - 1, back + (e.key === "p" ? 1 : -1)));
+      input.value = back < 0 ? "" : history[back];
+      render();
+    }
   });
   // Clique no fundo (fora da caixa) fecha.
   dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
