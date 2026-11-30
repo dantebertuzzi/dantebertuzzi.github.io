@@ -1,5 +1,6 @@
 # Pacotes da Tabela 1. As descrições e os rótulos de área ficam em _data/i18n.yml.
-# activity e version são atualizados por scripts/update_packages.rb (workflow semanal).
+# activity, version, stars, release e released são atualizados por
+# scripts/update_packages.rb (workflow semanal).
 
 - name: MicroSUS.jl
   slug: microsus
@@ -8,7 +9,10 @@
   docs: https://dantebertuzzi.github.io/MicroSUS.jl/
   domain: health
   version: "0.5.1"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 17, 3, 0, 4, 0, 0, 0, 17, 1, 2, 0, 0, 33, 1, 0, 0, 0, 0, 9, 0, 0]
+  stars: 2
+  release: "v0.5.1"
+  released: "2026-11-14"
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 17, 3, 0, 4, 0, 0, 0, 17, 1, 2, 0, 0, 33, 1, 0, 0, 0, 0, 9, 0, 0, 0]
 
 - name: BRElections.jl
   slug: brelections
@@ -16,7 +20,10 @@
   code: https://github.com/dantebertuzzi/BRElections.jl
   domain: elections
   version: "0.4.1"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 5, 0, 0, 0, 2, 2, 0, 0, 0, 0, 20, 8, 0, 2, 0, 0, 0, 0]
+  stars: 2
+  release: "v0.4.1"
+  released: "2026-10-26"
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 5, 0, 0, 0, 2, 2, 0, 0, 0, 0, 20, 8, 0, 2, 0, 0, 0, 0, 0]
 
 - name: DeBRief.jl
   slug: debrief
@@ -25,7 +32,10 @@
   docs: https://dantebertuzzi.github.io/DeBRief.jl/
   domain: public safety
   version: "0.1.4"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 2, 2, 0, 3, 0, 3, 0, 1, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0]
+  stars: 3
+  release: "v0.1.4"
+  released: "2026-10-11"
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 2, 2, 0, 3, 0, 3, 0, 1, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0]
 
 - name: OBISClient.jl
   slug: obisclient
@@ -34,7 +44,10 @@
   docs: https://dantebertuzzi.github.io/OBISClient.jl/
   domain: biodiversity
   version: "0.2.0"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 34, 1, 0, 0, 10, 0, 0, 0, 0, 0, 1, 0]
+  stars: 2
+  release: "v0.1.0"
+  released: "2026-09-11"
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 34, 1, 0, 0, 10, 0, 0, 0, 0, 0, 1, 0, 0]
 
 - name: MissingPatterns.jl
   slug: missingpatterns
@@ -43,7 +56,10 @@
   docs: https://dantebertuzzi.github.io/MissingPatterns.jl/
   domain: data quality
   version: "0.8.0"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 0, 0, 1, 4, 0, 0, 1, 13, 1, 0, 0, 0, 0, 7, 0, 0, 0, 5, 1, 0]
+  stars: 7
+  release: "v0.8.0"
+  released: "2026-11-14"
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 0, 0, 1, 4, 0, 0, 1, 13, 1, 0, 0, 0, 0, 7, 0, 0, 0, 5, 1, 0, 0]
 
 - name: Perth.jl
   slug: perth
@@ -52,7 +68,10 @@
   docs: https://dantebertuzzi.github.io/Perth.jl/
   domain: tools
   version: "0.16.1"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 3, 21, 76, 42, 0, 4, 10, 8, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+  stars: 11
+  release: "v0.16.1"
+  released: "2026-09-14"
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 3, 21, 76, 42, 0, 4, 10, 8, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
 
 - name: Kanon.jl
   slug: kanon
@@ -61,7 +80,8 @@
   docs: https://dantebertuzzi.github.io/Kanon.jl/
   domain: tools
   version: "0.1.0"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 34, 6, 21, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0]
+  stars: 2
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 34, 6, 21, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 
 - name: Liquid.jl
   slug: liquid
@@ -69,4 +89,7 @@
   code: https://github.com/dantebertuzzi/Liquid.jl
   domain: tools
   version: "0.1.0"
-  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  stars: 2
+  release: "v0.1.0"
+  released: "2026-09-06"
+  activity: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

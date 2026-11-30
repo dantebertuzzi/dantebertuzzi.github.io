@@ -17,7 +17,8 @@ const sections = () =>
 const packages = () =>
   [...document.querySelectorAll("#pkgs tbody tr")].map((tr) => {
     const a = tr.querySelector(".c-pkg a");
-    return { name: a?.textContent.trim() ?? "", href: a?.href, ver: tr.querySelector(".c-ver")?.textContent.trim() ?? "" };
+    return { name: a?.textContent.trim() ?? "", href: a?.href, ver: tr.dataset.version ?? "",
+      stars: tr.dataset.stars ?? "0", released: tr.dataset.released ?? "" };
   }).filter((p) => p.name);
 
 // Destinos de "open": pacotes, sites, GitHub, DOI e código do preprint.
@@ -45,7 +46,7 @@ export function makeTerminal(term) {
 
     ls: (arg) => {
       if (arg && /^pac|^pkg|^pack/.test(fold(arg)))
-        return packages().map((p) => pad(p.name, 24) + p.ver).join("\n");
+        return packages().map((p) => pad(p.name, 24) + pad(p.ver, 9) + pad(`★${p.stars}`, 6) + (p.released || "—")).join("\n");
       return sections().map((s) => pad(s.id + "/", 12) + `${s.num} ${s.title}`).join("\n");
     },
 

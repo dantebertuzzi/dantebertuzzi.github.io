@@ -3,6 +3,12 @@ const versionKey = (v) => v.split(".").map(Number).reduce((acc, n) => acc * 1000
 
 export function initTableSort(table) {
   if (!table) return;
+  // Datas de release legíveis no idioma da página (o HTML traz AAAA-MM-DD).
+  const fmt = new Intl.DateTimeFormat(document.documentElement.lang, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  table.querySelectorAll("time[datetime]").forEach((t) => {
+    const d = new Date(`${t.dateTime}T00:00:00Z`);
+    if (!Number.isNaN(d.getTime())) t.textContent = fmt.format(d);
+  });
   const body = table.tBodies[0];
 
   table.querySelectorAll("thead button").forEach((button) =>

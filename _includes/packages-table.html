@@ -7,18 +7,22 @@
     <th scope="col" aria-sort="none"><button type="button" data-key="domain">{{ t.th_dom }}</button></th>
     <th scope="col" aria-sort="none"><button type="button" data-key="version" data-type="ver">{{ t.th_ver }}</button></th>
     <th scope="col" aria-sort="none"><button type="button" data-key="commits" data-type="num">{{ t.th_act }}</button></th>
+    <th scope="col" aria-sort="none"><button type="button" data-key="stars" data-type="num" aria-label="{{ t.th_star }}">{% include icon-star.svg %}</button></th>
     <th scope="col">{{ t.th_lnk }}</th>
   </tr></thead>
   <tbody>
   {%- for p in site.data.packages %}
     {%- assign commits = 0 -%}
     {%- for n in p.activity %}{% assign commits = commits | plus: n %}{% endfor %}
-    <tr data-name="{{ p.name | downcase }}" data-domain="{{ t.domains[p.domain] | downcase }}" data-version="{{ p.version }}" data-commits="{{ commits }}">
+    <tr data-name="{{ p.name | downcase }}" data-domain="{{ t.domains[p.domain] | downcase }}" data-version="{{ p.version }}" data-commits="{{ commits }}" data-stars="{{ p.stars | default: 0 }}" data-released="{{ p.released }}">
       <td class="c-n">{{ forloop.index }}</td>
       <th scope="row" class="c-pkg"><a href="{{ p.url }}">{{ p.name }}</a><span class="desc">{{ t.packages[p.slug] }}</span></th>
       <td class="c-dom">{{ t.domains[p.domain] }}</td>
-      <td class="c-ver">{{ p.version }}</td>
+      <td class="c-ver">{{ p.version }}
+        {%- if p.release %}<span class="rel" title="{{ t.rel_last }}">{% assign tag = 'v' | append: p.version %}{% unless p.release == tag %}{{ p.release }} · {% endunless %}<time datetime="{{ p.released }}">{{ p.released }}</time></span>
+        {%- else %}<span class="rel">{{ t.rel_none }}</span>{% endif %}</td>
       <td class="c-act">{% include sparkline.html weeks=p.activity %}<span class="n">{{ commits }}</span></td>
+      <td class="c-star">{% include icon-star.svg %} {{ p.stars | default: 0 }}<span class="sr-only"> {{ t.th_star | downcase }}</span></td>
       <td class="c-lnk"><a href="{{ p.code }}">{{ t.l_code }}</a>{% if p.docs %} · <a href="{{ p.docs }}">{{ t.l_docs }}</a>{% endif %}</td>
     </tr>
   {%- endfor %}

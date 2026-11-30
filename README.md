@@ -34,7 +34,7 @@ _includes/               head (SEO), structured data, header, footer,
                          section heading, figure, packages table, sparkline,
                          flags, icons
 _data/i18n.yml           interface strings per language
-_data/packages.yml       Table 1: version and weekly commits per package
+_data/packages.yml       Table 1: version, weekly commits, stars, latest release
 _includes/cmd.html       command palette dialog
 assets/css/style.css     all styles (five colour themes, self-hosted fonts)
 assets/fonts/            JetBrains Mono and Press Start 2P, woff2, SIL Open Font License
@@ -108,7 +108,8 @@ languages with their alternates.
 ## Package data
 
 `scripts/update_packages.rb` reads each package's weekly commits (GitHub
-`/stats/commit_activity`) and the version in its `Project.toml`, and rewrites
+`/stats/commit_activity`), the version in its `Project.toml`, the repository's
+stars and its latest published release (tag and date), and rewrites
 `_data/packages.yml`. The *Update package data* workflow runs it every Monday,
 commits any change and redeploys. To run it locally:
 

@@ -56,12 +56,15 @@ pt:
   fig_l: "<b>Figura 1</b>"
   fig_c: 'Chuva por ano hidrológico na estação 82983 do INMET, Petrolina, 1963/64–2020/21 (47 anos com dados válidos; círculos vazados marcam os anos com dados insuficientes). Tracejado: a média dos 35 anos válidos de 1963/64 a 2008/09. Contínuo: uma tendência de Sen–Theil ajustada aqui à mesma série, −60 mm por década; o artigo relata −60 [−87; −33]. <span class="pull">Um ano seco é ruído. Seis décadas deles são tendência.</span>'
   tbl_l: "<b>Tabela 1</b>"
-  tbl_c: Atividade é o número de commits por semana nas últimas 52 semanas, segundo o GitHub. Selecione o cabeçalho de uma coluna para ordenar.
+  tbl_c: Atividade é o número de commits por semana nas últimas 52 semanas e ★ as estrelas do repositório, segundo o GitHub; abaixo da versão, a data do último release. Selecione o cabeçalho de uma coluna para ordenar.
   th_pkg: Pacote
   th_dom: Área
   th_ver: Versão
   th_act: Atividade, 52 sem.
   th_lnk: Links
+  th_star: "Estrelas no GitHub"
+  rel_last: "Último release publicado"
+  rel_none: "sem release"
   l_code: código
   l_docs: docs
   foot: Composto em JetBrains Mono · sem rastreadores · <a href="https://github.com/dantebertuzzi/dantebertuzzi.github.io">código-fonte</a>
@@ -138,12 +141,15 @@ en:
   fig_l: "<b>Figure 1</b>"
   fig_c: 'Rainfall per hydrological year at INMET station 82983, Petrolina, 1963/64–2020/21 (47 years with valid data; hollow dots mark years with insufficient data). Dashed: the mean of the 35 valid years from 1963/64 to 2008/09. Solid: a Sen–Theil trend fitted here to the same series, −60 mm per decade; the paper reports −60 [−87; −33]. <span class="pull">One dry year is noise. Six decades of them are a trend.</span>'
   tbl_l: "<b>Table 1</b>"
-  tbl_c: Activity is commits per week over the last 52 weeks, from GitHub. Select a column header to sort.
+  tbl_c: Activity is commits per week over the last 52 weeks and ★ the repository's stars, from GitHub; under the version, the date of the latest release. Select a column header to sort.
   th_pkg: Package
   th_dom: Domain
   th_ver: Version
   th_act: Activity, 52 wk
   th_lnk: Links
+  th_star: "GitHub stars"
+  rel_last: "Latest published release"
+  rel_none: "no release"
   l_code: code
   l_docs: docs
   foot: Set in JetBrains Mono · no trackers · <a href="https://github.com/dantebertuzzi/dantebertuzzi.github.io">source</a>
@@ -220,12 +226,15 @@ it:
   fig_l: "<b>Figura 1</b>"
   fig_c: 'Precipitazioni per anno idrologico alla stazione INMET 82983, Petrolina, 1963/64–2020/21 (47 anni con dati validi; i cerchi vuoti indicano gli anni con dati insufficienti). Tratteggio: la media dei 35 anni validi dal 1963/64 al 2008/09. Linea continua: una tendenza di Sen–Theil stimata qui sulla stessa serie, −60 mm per decennio; l’articolo riporta −60 [−87; −33]. <span class="pull">Un anno secco è rumore. Sei decenni di anni secchi sono una tendenza.</span>'
   tbl_l: "<b>Tabella 1</b>"
-  tbl_c: L’attività è il numero di commit a settimana nelle ultime 52 settimane, da GitHub. Seleziona l’intestazione di una colonna per ordinare.
+  tbl_c: L’attività è il numero di commit a settimana nelle ultime 52 settimane e ★ le stelle del repository, da GitHub; sotto la versione, la data dell’ultima release. Seleziona l’intestazione di una colonna per ordinare.
   th_pkg: Pacchetto
   th_dom: Ambito
   th_ver: Versione
   th_act: Attività, 52 sett.
   th_lnk: Link
+  th_star: "Stelle su GitHub"
+  rel_last: "Ultima release pubblicata"
+  rel_none: "nessuna release"
   l_code: codice
   l_docs: doc
   foot: Composto in JetBrains Mono · nessun tracker · <a href="https://github.com/dantebertuzzi/dantebertuzzi.github.io">sorgente</a>
@@ -302,12 +311,15 @@ hu:
   fig_l: "<b>1. ábra</b>"
   fig_c: 'Csapadék hidrológiai évenként az INMET 82983-as állomásán, Petrolina, 1963/64–2020/21 (47 év érvényes adattal; az üres karikák az elégtelen adatú éveket jelölik). Szaggatott vonal: az 1963/64 és 2008/09 közötti 35 érvényes év átlaga. Folytonos vonal: ugyanerre a sorra itt illesztett Sen–Theil-trend, évtizedenként −60 mm; a tanulmány −60 [−87; −33] értéket közöl. <span class="pull">Egy száraz év csak zaj. Hat évtizednyi száraz év már trend.</span>'
   tbl_l: "<b>1. táblázat</b>"
-  tbl_c: Az aktivitás a heti commitok száma az elmúlt 52 hétben, a GitHub adatai alapján. A rendezéshez válassz egy oszlopfejlécet.
+  tbl_c: Az aktivitás a heti commitok száma az elmúlt 52 hétben, a ★ a tároló csillagai, a GitHub adatai alapján; a verzió alatt a legutóbbi kiadás dátuma. A rendezéshez válassz egy oszlopfejlécet.
   th_pkg: Csomag
   th_dom: Terület
   th_ver: Verzió
   th_act: Aktivitás, 52 hét
   th_lnk: Linkek
+  th_star: "Csillagok a GitHubon"
+  rel_last: "Legutóbbi közzétett kiadás"
+  rel_none: "nincs kiadás"
   l_code: kód
   l_docs: dokumentáció
   foot: JetBrains Mono betűtípussal · követők nélkül · <a href="https://github.com/dantebertuzzi/dantebertuzzi.github.io">forráskód</a>
@@ -384,12 +396,15 @@ ro:
   fig_l: "<b>Figura 1</b>"
   fig_c: 'Precipitații pe an hidrologic la stația INMET 82983, Petrolina, 1963/64–2020/21 (47 de ani cu date valide; cercurile goale marchează anii cu date insuficiente). Linie întreruptă: media celor 35 de ani valizi din 1963/64 până în 2008/09. Linie continuă: o tendință Sen–Theil ajustată aici pe aceeași serie, −60 mm pe deceniu; lucrarea raportează −60 [−87; −33]. <span class="pull">Un an secetos e zgomot. Șase decenii de ani secetoși sunt o tendință.</span>'
   tbl_l: "<b>Tabelul 1</b>"
-  tbl_c: Activitatea reprezintă numărul de commit-uri pe săptămână din ultimele 52 de săptămâni, de pe GitHub. Selectează antetul unei coloane pentru a sorta.
+  tbl_c: Activitatea reprezintă numărul de commit-uri pe săptămână din ultimele 52 de săptămâni, iar ★ stelele depozitului, de pe GitHub; sub versiune, data ultimei versiuni publicate. Selectează antetul unei coloane pentru a sorta.
   th_pkg: Pachet
   th_dom: Domeniu
   th_ver: Versiune
   th_act: Activitate, 52 săpt.
   th_lnk: Linkuri
+  th_star: "Stele pe GitHub"
+  rel_last: "Ultima versiune publicată"
+  rel_none: "fără release"
   l_code: cod
   l_docs: documentație
   foot: Cules în JetBrains Mono · fără trackere · <a href="https://github.com/dantebertuzzi/dantebertuzzi.github.io">sursă</a>
